@@ -63,7 +63,7 @@ dependencies {
     implementation 'androidx.activity:activity-compose:1.8.2'
     implementation 'androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0'
 
-    // ✅ YEH LINE ADD KI HAI — XML theme ke liye zaroori
+    // AppCompat — XML base theme ke liye (Theme.AppCompat.DayNight.NoActionBar)
     implementation 'androidx.appcompat:appcompat:1.6.1'
 
     // Compose BOM
@@ -105,3 +105,4 @@ dependencies {
     androidTestImplementation 'androidx.test.ext:junit:1.1.5'
     androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
 }
+
