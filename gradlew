@@ -1,9 +1,3 @@
-#!/bin/sh
-#
-# Copyright 2015 the original author or authors.
-#
-# Gradle start up script for POSIX compatible shells
-
 APP_NAME="Gradle"
 APP_BASE_NAME=`basename "$0"`
 
@@ -25,4 +19,4 @@ cd "$SAVED" >/dev/null
 
 CLASSPATH=$APP_HOME/gradle/wrapper/gradle-wrapper.jar
 
-exec "$JAVACMD" "${JVM_OPTS[@]}" -classpath "$CLASSPATH" org.gradle.wrapper.GradleWrapperMain "$@"
+exec "$JAVACMD" $JVM_OPTS -classpath "$CLASSPATH" org.gradle.wrapper.GradleWrapperMain "$@"
