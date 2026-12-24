@@ -71,7 +71,7 @@ APK output: `app/build/outputs/apk/debug/app-debug.apk`
   - `GetLoginData_response.bin` — raw binary response body
   - (one file per distinct endpoint)
 
-## Target Directories Written
+## Target Directories Writtennn
 
 ```
 /storage/emulated/0/Android/data/com.dts.freefireth/files/localconfig.json
