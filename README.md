@@ -1,4 +1,4 @@
-# Game API Capture
+# Game API Capture 
 
 A native Android application that intercepts and captures game API traffic using Shizuku for privileged file access.
 
